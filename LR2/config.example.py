@@ -1,7 +1,7 @@
 DB_CONFIG = {
     "dbname": "postgres",
     "user": "postgres",
-    "password": "4114",
+    "password": "(your password)",
     "host": "localhost",
     "port": 5432
 }
