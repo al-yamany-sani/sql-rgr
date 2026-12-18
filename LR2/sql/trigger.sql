@@ -136,3 +136,4 @@ DELETE FROM public."Player" WHERE "Player_ID" = 900002;
 SELECT * FROM public."Player_Audit_Log";
 
 -- СЦЕНАРІЙ 4 (помилка DELETE: останній воротар)
+DELETE FROM public."Player" WHERE "Player_ID" = 900001;
