@@ -13,7 +13,7 @@ class FootballModel:
     def get_connection(self):
         return psycopg.connect(self.conn_info)
 
-    # ==================== CRUD: TEAM ====================
+    # CRUD: TEAM 
     def get_all_teams(self):
         try:
             with self.get_connection() as conn:
@@ -70,7 +70,7 @@ class FootballModel:
         except psycopg.Error:
             return False, "Помилка БД при видаленні команди."
 
-    # ==================== CRUD: PLAYER ====================
+    #  CRUD: PLAYER 
     def get_all_players(self):
         try:
             with self.get_connection() as conn:
@@ -131,7 +131,7 @@ class FootballModel:
         except psycopg.Error:
             return False, "Помилка БД при видаленні гравця."
 
-    # ==================== CRUD: MATCH ====================
+    # CRUD: MATCH 
     def get_all_matches(self):
         try:
             with self.get_connection() as conn:
@@ -191,7 +191,7 @@ class FootballModel:
         except psycopg.Error:
             return False, "Помилка БД при видаленні матчу."
 
-    # ==================== CRUD: TEAM_MATCH ====================
+    # CRUD: TEAM_MATCH 
     def get_all_team_matches(self):
         try:
             with self.get_connection() as conn:
@@ -256,7 +256,7 @@ class FootballModel:
         except psycopg.Error:
             return False, "Помилка БД при видаленні запису з Team_Match."
 
-    # ==================== GENERATE SERIES ====================
+    # GENERATE SERIES 
     def generate_random_data(self, players_count):
         start_time = time.time()
         sql_teams = '''
@@ -308,7 +308,7 @@ class FootballModel:
         except psycopg.Error:
             return False, "Помилка БД під час пакетної генерації даних."
 
-    # ==================== 3 SEARCH QUERIES ====================
+    # 3 SEARCH QUERIES 
     def search_players_by_name(self, pattern):
         start_time = time.time()
         query = '''
